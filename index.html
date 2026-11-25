@@ -8,7 +8,7 @@
     </head>
 
   <link rel="stylesheet"
-    href="https://fonts.googleapis.com/css?family=Playpen+Sans|Oldenburg">
+    href="https://fonts.googleapis.com/css?family=Playpen+Sans|Oldenburg|Winky+Rough|Electrolize">
    
     
 
@@ -36,12 +36,12 @@
         <p style = "position: absolute; top:4px; left:2px; margin: 15px; font-family: Marker Felt, fantasy;">CometOS</p>
       </div>
 
-      <p id = "timeElement"; style = "position: absolute; top: 5px; font-family: serif; margin: 15px; right:0px;">
+      <p id = "timeElement"; style = "position: absolute; top: 5px; font-family: Winky Rough, serif; margin: 15px; right:0px;">
         Time
 
       </p>
 
-      <p id = "batteryElement"; style = "position: absolute; top:0px; left:50%; transform: translate(-50%); font-family: serif; margin: 15px;">
+      <p id = "batteryElement"; style = "position: absolute; top:0px; left:50%; transform: translate(-50%); font-family: Winky Rough, serif; margin: 15px;">
         Battery</p>
 
     </div>
@@ -62,6 +62,12 @@
 
       <div id = "familyTreeOpen" class = "bottomBarWrapper">
         <p style = "font-size: 40px; margin: 0px;" class = "bottomBarIcon">🌲</p>
+      </div>
+
+      <div style = "width: 50px;"> </div>
+
+      <div id = "relseiðrIcon" class = "bottomBarWrapper">
+        <img src = "Relseiðr Book Icon.png" id = "relseiðrOpen" class = "bottomBarIcon" style = "height: 50px; width: auto;">
       </div>
 
       <div style = "width: 50px;"> </div>
@@ -294,6 +300,24 @@
   </div>
 
 
+  <!-- #endregion-->
+
+
+  <!-- #region Terminal-->
+   <div class = "window" id = "terminal">
+    <div id = "terminalHeader">
+      <p style = "justify-self: center; margin: 5px; font-family: Winky Rough, serif;">Terminal</p>
+    </div>
+
+
+    <div id = "textWrapper" style = "color: lightblue; font-family: Electrolize, serif; overflow-y: auto; position: absolute; top: 25px; bottom: 48px; left: 0px; right: 0px;">
+      <p style = "margin-top: 40px; margin-left: 20px;">This is the terminal. Type 'help' for a list of commands.</p>
+    </div>
+    
+    
+    <input id = "terminalInput">
+
+   </div>
   <!-- #endregion-->
 
   <script src="script.js" charset="utf-8"></script>
