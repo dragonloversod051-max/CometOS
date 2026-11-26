@@ -671,3 +671,28 @@ function calculate () {
   step = 4
 }
 // #endregion
+
+
+var terminal = document.getElementById("terminal")
+var termI = document.getElementById("terminalInput")
+var textW = document.getElementById("textWrapper")
+// #region Terminal
+
+function newP(message) {
+  const answer = document.createElement("p");
+  answer.style.color = "lightblue"
+  answer.style.fontFamily = "Electrolize, serif"
+  answer.style.marginLeft = "20px"
+  answer.textContent = message;
+  textWrapper.appendChild(answer);
+}
+
+
+document.addEventListener("keydown", function(event) {
+  if (event.key === "Enter") {
+    if (termI.value.trim() === "help") {
+      newP("heres the list");
+    }
+  }
+})
+// #endregion
