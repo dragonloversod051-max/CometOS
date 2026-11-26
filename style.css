@@ -273,3 +273,37 @@ button{
     font-size: 50px;
     text-align: right;
 }
+
+
+#terminal{
+    background-color: black;
+    width: 500px; 
+    height: 250px;
+    padding-top: 0px;
+    border: 0px;
+    overflow: hidden;
+    overflow-y: scroll;
+    scrollbar-width: none;
+}
+
+#terminalHeader{
+    top:0px; 
+    height: 25px; 
+    background-color: rgb(198, 198, 198);
+    left: 0px;
+    right: 0px;
+    position: absolute;
+}
+
+#terminalInput{
+    font-family: Electrolize, serif; 
+    color: lightblue; 
+    bottom: 20px; 
+    position: absolute; 
+    width: 480px; 
+    left: 50%; 
+    transform: translate(-50%,0);
+    border-color: lightblue;
+    border-width: 5px;
+    background-color: rgb(54, 60, 66);
+}
