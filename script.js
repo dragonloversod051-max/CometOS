@@ -673,10 +673,13 @@ function calculate () {
 // #endregion
 
 
+
+// #region Terminal
+
 var terminal = document.getElementById("terminal")
 var termI = document.getElementById("terminalInput")
 var textW = document.getElementById("textWrapper")
-// #region Terminal
+
 
 function newP(message) {
   const answer = document.createElement("p");
@@ -687,11 +690,68 @@ function newP(message) {
   textWrapper.appendChild(answer);
 }
 
+function selectInTerminal() {
+  const parasT = document.querySelectorAll("#textWrapper p")
+  parasT.forEach(clearTerminal);
+}
+
+function clearTerminal(p) {
+  p.remove();
+}
 
 document.addEventListener("keydown", function(event) {
   if (event.key === "Enter") {
+
+
     if (termI.value.trim() === "help") {
-      newP("heres the list");
+      newP("List of Commands:")
+      newP("about - About the OS(told from Comet's perspective)");
+      newP("why - Why was the actual OS built");
+      newP("cast spell <anything>")
+      newP("clear - Clears the terminal")
+    }
+
+    else if (termI.value.trim() === "about") {
+      newP(`This is my WebOS! (I am, obviously, Comet) When I started at the Arx
+        Nubium, they said we needed a place to keep all our thoughts, and observations
+        and other stuff. And they were pretty lenient with what
+        exactly it could be. Some people used journals, some used holograms, and
+        I used this WebOS! Here are all the features!`)
+        
+      newP(`-Calculator`)
+      newP(`- Notes app`)
+      newP(`- An intro(obviously)`)  
+      newP(`- Family tree (pretty cool right)`)  
+      newP(`- This Terminal!`)  
+    }
+
+
+
+  else if (termI.value.trim() === "why") {
+    newP(`CometOS was built as a project for the Stardance challenge (2026) by
+      Hack Club, as I (the developer) was starting out with html, js and css
+      using WebOS guide. Since then it has been shipped to Hack Club Phantom
+      with new updates, and as I personally love it and its idea it continues to
+      be updated.`)
+  }
+
+  else if (termI.value.includes("cast spell")) {
+    newP("Error 52: Magical essence is offline. arcnOS version 11.0+ required to access from device.")
+  }
+
+  else if(termI.value.trim() === "clear") {
+    selectInTerminal()
+    newP("This is the terminal. Type 'help' for a list of commands.")
+  }
+
+  //if they just type a non existent command
+  else {
+    newP(`Command not recognized. Please try again`)
+  }
+
+  //clears the input bar
+  if (termI.value.trim() !== "") {
+    termI.value = ""
     }
   }
 })
