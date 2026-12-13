@@ -710,6 +710,7 @@ document.addEventListener("keydown", function(event) {
       newP("cast spell <anything>");
       newP("clear - Clears the terminal");
       newP("open syn - Shows all <open> commands");
+      newP("close syn - Shows all <close> commands");
     }
 
     else if (termI.value.trim() === "about") {
@@ -775,7 +776,43 @@ document.addEventListener("keydown", function(event) {
       openWindow(settings)
     }
     // #endregion
-    
+  
+    // #region 'close' commands
+    else if(termI.value.trim() === "close syn") {
+      newP("All close commands:")
+      newP("close intro")
+      newP("close notebook")
+      newP("close tree")
+      newP("close calculator")
+      newP("close settings")
+      newP("close terminal")
+    }
+
+    else if(termI.value.trim() === "close intro") {
+      closeWindow(welcomeScreen)
+    }
+
+    else if(termI.value.trim() === "close notebook") {
+      closeWindow(notebook)
+    }
+
+    else if(termI.value.trim() === "close tree") {
+      closeWindow(familyTree)
+    }
+
+    else if(termI.value.trim() === "close calculator") {
+      closeWindow(calculator)
+    }
+
+    else if(termI.value.trim() === "close settings") {
+      closeWindow(settings)
+    }
+
+    else if(termI.value.trim() === "close terminal") {
+      closeWindow(terminal)
+    }
+
+    // #endregion
 
     //if they just type a non existent command
     else {
