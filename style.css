@@ -1,0 +1,344 @@
+/* #region Global Styles */
+.closeButton{
+    cursor: pointer; 
+    position: absolute; 
+    right: 1%; 
+    transform: translate(-1%); 
+    top: 0px; 
+    font-size: 20px; 
+    margin: 0px;
+}
+
+.draggableWindow{
+    position: absolute; 
+    left: 1%; 
+    transform: translate(-1%); 
+    top: 0px; 
+    font-size: 30px; 
+    margin: 0px;
+}
+
+.window{
+    border:solid;
+    border-radius: 10px; 
+    padding: 20px; 
+    position: absolute;
+    top: 50%; 
+    left: 50%; 
+    transform: translate(-50%, -50%);
+}
+
+.bar{
+display:flex; 
+background-color: rgba(189, 248, 255, 0.6); 
+margin: 0px; 
+padding: 0px; 
+position: absolute;
+position: fixed;
+width: 100%; 
+height: 50px;
+backdrop-filter: blur(5px);
+}
+
+.selected{
+background-color: rgba(217, 255, 170, 0.8);
+}
+
+.Button{
+    width:106px; 
+    height: 54px; 
+    position: absolute;
+    background-color: transparent;
+    border-width: 0px;
+    border-radius: 10px;
+}
+
+.Button:hover{
+    background-color: rgba(0, 0, 0, 0.1);
+}
+/* #endregion */
+
+/* #region Notes Sidebar */
+#NotesSidebar{
+    position: absolute;
+}
+
+.sbTitle{
+    font-family: Playpen Sans;
+    padding-top: 30px; 
+    margin-left: 2px; 
+    padding-bottom: 0px; 
+    margin-bottom: 0px; 
+    line-height:0.8;
+    margin-top: 1px;
+}
+
+.sbDate{
+    font-family: Playpen Sans; 
+    margin-left: 2px; 
+    line-height: 0.5;
+    margin-bottom: 0px;
+}
+
+/* #endregion */
+
+
+
+/* #region Character Buttons */
+
+#skålgardButton{
+    left: 35px;
+    top: 548px;
+}
+
+#calzarButton{
+    left: 159px;
+    top: 548px;
+}
+
+#torsteinButton{
+    left: 159px;
+    top: 435px;
+}
+
+#fulleriButton{
+    left: 35px;
+    top: 435px;
+}
+
+#caspianButton{
+    left: 159px;
+    top: 322px;
+}
+
+#runaButton{
+    left: 283px;
+    top: 322px;
+}
+
+#evelynButton{
+    left: 283px;
+    top: 435px;
+}
+
+#torrinButton{
+    left: 159px;
+    top: 209px;
+}
+
+#cometButton{
+    left: 343px;
+    top: 546px;
+    width:110px;
+    height: 58px;
+    position: absolute;
+    background-color: transparent;
+    border-width: 0px;
+    border-radius: 10px;
+}
+
+#cometButton:hover{
+    background-color: rgba(0, 0, 0, 0.1);
+}
+
+#tavrocButton{
+    left: 407px;
+    top: 435px;
+}
+
+#calfordButton{
+    left: 531px;
+    top: 435px;
+}
+
+#sorchaButton{
+    left:655px;
+    top: 435px;
+}
+
+#valcoButton{
+    left:779px;
+    top: 435px;
+}
+
+#cassieButton{
+    left: 717px;
+    top: 548px;
+}
+
+#tenerisButton{
+    left: 407px;
+    top: 322px;
+}
+
+#kaelenButton{
+    left: 531px;
+    top: 322px;
+}
+
+#lyraButton{
+    left: 407px;
+    top: 209px;
+}
+
+#alvisButton{
+    left: 531px;
+    top: 209px;
+}
+
+#ericButton{
+    left: 531px;
+    top: 96px;
+}
+/* #endregion */
+
+.bottomBarIcon{  
+    pointer-events: auto;
+    text-align: center;
+}
+
+.bottomBarWrapper{
+    box-sizing: content-box;
+}
+
+
+.settingsWP{
+    height: 150px;
+    width: auto;
+    pointer-events: auto;
+    padding: 0px;
+    margin: 0px;
+}
+
+.buttonWP{
+    border-width: 5px;
+    margin: 5px;
+    padding: 0px;
+    display: inline-flex;
+}
+
+.settingsWP:hover{
+    filter: brightness(0.5);
+}
+
+
+.selectedWPButton{
+    border-color: rgb(98, 182, 255) !important;
+}
+
+.nbNote p{
+    padding: 0px !important;
+    margin: 0px !important;
+}
+
+
+
+.calcButton button{
+    width: 75px;
+    height: 75px;
+    margin-top: 20px;
+    margin-left: 25px;
+    font-size: 50px;
+    text-align: center;
+    color: white;
+    border-width: 5px;
+}
+
+.numPad{
+    background-color: rgb(177,177,177);
+}
+
+
+
+.funcB{
+    background-color: black;
+}
+
+
+
+button{
+    cursor: pointer;
+}
+
+#calcDisplay{
+    width: 450px; 
+    background-color: rgb(123, 130, 100); 
+    display:flex; 
+    justify-self: center; 
+    height: 70px; 
+    border-color: black; 
+    border-radius: 20px; 
+    border-width: 10px;
+    margin-top: 40px;
+    font-size: 50px;
+    text-align: right;
+}
+
+
+#terminal{
+    background-color: black;
+    width: 500px; 
+    height: 250px;
+    padding-top: 0px;
+    border: 0px;
+    overflow: hidden;
+    overflow-y: scroll;
+    scrollbar-width: none;
+}
+
+#terminalHeader{
+    top:0px; 
+    height: 25px; 
+    background-color: rgb(198, 198, 198);
+    left: 0px;
+    right: 0px;
+    position: absolute;
+}
+
+#terminalInput{
+    font-family: Electrolize, serif; 
+    color: lightblue; 
+    bottom: 20px; 
+    position: absolute; 
+    width: 480px; 
+    left: 50%; 
+    transform: translate(-50%,0);
+    border-color: lightblue;
+    border-width: 5px;
+    background-color: rgb(54, 60, 66);
+}
+
+
+
+.settingsGrid{
+    display: grid;
+    grid-template-columns: 200px 300px;
+    grid-template-areas:
+        "desc1 desc2"
+        "style apply"
+        "empty apply2";
+}
+
+.sgTop1{
+    grid-area: desc1;
+}
+
+.sgTop2{
+    grid-area: desc2;
+}
+
+.sgLeft{
+    grid-area: style;
+    max-width: 100px;
+}
+
+.sgRight{
+    grid-area: apply;
+
+}
+
+.sgRight2{
+    grid-area: apply2;    
+    display: flex;
+    flex-direction: column;
+}
