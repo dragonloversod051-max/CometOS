@@ -79,7 +79,13 @@
       <div style = "width: 50px;"> </div>
 
       <div id = "calculatorIcon" class = "bottomBarWrapper">
-        <img src = "calculator.png" id = "calculatorOpen" class = "bottomBarIcon" style = "height: 50px; width: auto;">
+        <img src = "calculator.png" id = "calculatorOpen" class = "bottomBarIcon">
+      </div>
+
+      <div style = "width: 50px;"> </div>
+
+      <div id = "terminalIcon" class = "bottomBarWrapper">
+        <img src = "terminal.png" id = "terminalOpen" class = "bottomBarIcon">
       </div>
     </div>
   <!-- #endregion-->
@@ -329,14 +335,17 @@
 
 
   <!-- #region Terminal-->
-   <div class = "window" id = "terminal">
-    <div id = "terminalHeader">
-      <p style = "justify-self: center; margin: 5px; font-family: Winky Rough, serif;">Terminal</p>
+   <div class = "window" id = "terminal" style = "display: none;">
+
+    <div id = "terminalHeader" style = "height: 36px;">
+      <p class = "draggableWindow" id = "terminalheader">✋</p>
+      <p style = "justify-self: center; margin: 10px; font-family: Winky Rough, serif;">Terminal</p>
+      <p class = "closeButton" id = "terminalClose">❌</p>
     </div>
 
 
-    <div id = "textWrapper" style = "color: lightblue; font-family: Electrolize, serif; overflow-y: auto; position: absolute; top: 25px; bottom: 48px; left: 0px; right: 0px;">
-      <p style = "margin-top: 40px; margin-left: 20px;">This is the terminal. Type 'help' for a list of commands.</p>
+    <div id = "textWrapper" style = "color: lightblue; font-family: Electrolize, serif; overflow-y: auto; position: absolute; top: 36px; bottom: 48px; left: 0px; right: 0px;">
+      <p style = "margin-top: 16px; margin-left: 20px;">This is the terminal. Type 'help' for a list of commands.</p>
     </div>
     
     

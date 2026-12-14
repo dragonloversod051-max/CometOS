@@ -47,6 +47,7 @@ dragElement(document.getElementById("familyTree"));
 dragElement(document.getElementById("relseithurInfo"));
 dragElement(document.getElementById("settings"));
 dragElement(document.getElementById("calculator"));
+dragElement(document.getElementById("terminal"));
 // Step 1: Define a function called `dragElement` that makes an HTML element draggable.
 function dragElement(element) {
   // Step 2: Set up variables to keep track of the element's position.
@@ -126,7 +127,8 @@ var notebook = document.querySelector("#notebook");
 var welcomeScreen = document.querySelector("#welcome");
 var familyTree = document.querySelector("#familyTree");
 var settings = document.querySelector("#settings");
-var calculator = document.querySelector("#calculator")
+var calculator = document.querySelector("#calculator");
+var terminal = document.querySelector("#terminal");
 
 function closeWindow(element) {
   element.style.display = "none";
@@ -146,7 +148,8 @@ var notebookClose = document.querySelector("#notebookClose");
 var welcomeScreenClose = document.querySelector("#welcomeClose");
 var familyTreeClose = document.querySelector("#familyTreeClose");
 var settingsClose = document.querySelector("#settingsClose");
-var calculatorClose = document.querySelector("#calculatorClose")
+var calculatorClose = document.querySelector("#calculatorClose");
+var terminalClose = document.querySelector("#terminalClose");
 
 //openbutton
 
@@ -155,6 +158,7 @@ var notebookScreenOpen = document.querySelector("#notebookOpen")
 var familyTreeScreenOpen = document.querySelector("#familyTreeOpen")
 var settingsScreenOpen = document.querySelector("#settingsOpen")
 var calculatorScreenOpen = document.querySelector("#calculatorOpen")
+var terminalScreenOpen = document.querySelector("#terminalOpen")
 
 welcomeScreenClose.addEventListener("click", function() {
   closeWindow(welcomeScreen);
@@ -167,6 +171,8 @@ familyTreeClose.addEventListener("click", function() {closeWindow(familyTree);})
 settingsClose.addEventListener("click", function() {closeWindow(settings);});
 
 calculatorClose.addEventListener("click", function() {closeWindow(calculator);});
+
+terminalClose.addEventListener("click", function() {closeWindow(terminal);});
 
 
 welcomeScreenOpen.addEventListener("click", function() {
@@ -191,6 +197,11 @@ settingsScreenOpen.addEventListener("click", function() {
 calculatorScreenOpen.addEventListener("click", function() {
   selectIcon(calculatorOpen)
   openWindow(calculator)
+})
+
+terminalScreenOpen.addEventListener("click", function() {
+  selectIcon(terminalOpen)
+  openWindow(terminal)
 })
 
 console.log("5");
@@ -228,6 +239,7 @@ addWindowTapHandling(notebook)
 addWindowTapHandling(familyTree)
 addWindowTapHandling(settings)
 addWindowTapHandling(calculator)
+addWindowTapHandling(terminal)
 
 console.log("7");
 
