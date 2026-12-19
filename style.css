@@ -314,33 +314,56 @@ button{
 
 .settingsGrid{
     display: grid;
-    grid-template-columns: 200px 300px;
+    grid-template-columns: 100px 150px;
+    grid-column-gap: 100px;
+    grid-row-gap: 10px;
     grid-template-areas:
         "desc1 desc2"
-        "style apply"
-        "empty apply2";
+        "apply style"
+        "apply2 style2"
+        "confirm confirm"
+
 }
 
-.sgTop1{
+#applyTo{
     grid-area: desc1;
 }
 
-.sgTop2{
+
+
+#fontStyle{
     grid-area: desc2;
 }
 
-.sgLeft{
-    grid-area: style;
-    max-width: 100px;
-}
-
-.sgRight{
+#tbLabel{
     grid-area: apply;
-
+    margin: 0px;    
 }
 
-.sgRight2{
-    grid-area: apply2;    
-    display: flex;
-    flex-direction: column;
+#topBarFS{
+    grid-area: style;
+}
+
+/* ahLabel is App Headings Label*/
+#ahLabel{
+    grid-area: apply2;
+    margin: 0px;
+}
+
+#appHeadingsFS{
+    grid-area: style2;
+}
+
+#confirmFS{
+    grid-area: confirm;
+}
+
+
+
+
+
+.tbText{
+    font-family: Winky Rough, serif;
+    margin: 15px;
+    position: absolute;
 }

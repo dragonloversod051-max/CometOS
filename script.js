@@ -590,6 +590,48 @@ else {
   document.body.style.backgroundImage = "url('Landscape.png')"
 }
 
+
+const confirmFS = document.getElementById("confirmFS")
+const topBarFS = document.getElementById("topBarFS")
+const appHeadingsFS = document.getElementById("appHeadingsFS")
+
+function masterFont (region, classy) {
+  
+  confirmFS.addEventListener("click", () => {
+
+    if (appHeadingsFS.value != "Original") {      
+      document.querySelectorAll(classy).forEach((text) => {
+      text.style.fontFamily = region.value})
+      console.log("1")
+    }
+
+    else {
+        const famTreeAH = document.getElementById("famTreeAH")
+        famTreeAH.style.fontFamily = "Marker Felt, fantasy"
+
+        const settingsAH = document.getElementById("settingsAH")
+        settingsAH.style.fontFamily = "Oldenburg"
+
+        const nbAH = document.getElementById("nbAH")
+        nbAH.style.fontFamily = "Comic Sans, cursive"
+
+        const termAH = document.getElementById("termAH")
+        termAH.style.fontFamily = "Winky Rough, serif"
+
+        console.log("BRUH")
+    }
+                
+    }     
+
+  )}
+
+
+masterFont(topBarFS, ".tbText")
+masterFont(appHeadingsFS, ".ahText")
+
+//oh my gehuine god. We now need to make a function for all this.
+
+
 // #endregion
 
 

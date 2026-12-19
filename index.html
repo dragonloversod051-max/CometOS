@@ -5,6 +5,7 @@
 
     <head>
       <link rel="stylesheet" type="text/css" href="style.css" />
+      <title>CometOS</title>
     </head>
 
   <link rel="stylesheet"
@@ -36,12 +37,12 @@
         <p style = "position: absolute; top:4px; left:2px; margin: 15px; font-family: Marker Felt, fantasy;">CometOS</p>
       </div>
 
-      <p id = "timeElement"; style = "position: absolute; top: 5px; font-family: Winky Rough, serif; margin: 15px; right:0px;">
+      <p id = "timeElement" style = "top: 5px; right:0px;" class = "tbText">
         Time
 
       </p>
 
-      <p id = "batteryElement"; style = "position: absolute; top:0px; left:50%; transform: translate(-50%); font-family: Winky Rough, serif; margin: 15px;">
+      <p id = "batteryElement" style = "top:0px; left:50%; transform: translate(-50%); " class = "tbText">
         Battery</p>
 
     </div>
@@ -102,7 +103,7 @@
           ✋
         </p>
         <p class = "closeButton" id = "familyTreeClose" style = "position: absolute;">❌</p>
-        <p style = "font-family: Marker Felt, fantasy; padding-top: 10px; margin-top: 0px; text-align: center;"> Family Tree App</p>
+        <p style = "font-family: Marker Felt, fantasy; padding-top: 10px; margin-top: 0px; text-align: center;" class = "ahText" id = "famTreeAH"> Family Tree App</p>
       </div>
       
       
@@ -165,7 +166,7 @@
         </p>
      
       <div style = "overflow-y: auto; max-height: 100%;">
-                <h1 style = "text-align: center; font-family: Comic Sans, cursive; ">Fantasy Notes</h1>
+                <h1 style = "text-align: center; font-family: Comic Sans, cursive; " id = "nbAH" class = "ahText">Fantasy Notes</h1>
 
           <!--Main Info-->
           <div style = "margin-left: 180px;">
@@ -234,11 +235,11 @@
 
   <!-- #region Settings App-->
 
-    <div id = "settings" class = "window" style = "width: 560px; height: 300px; background-color: rgba(255, 255, 255, 1); overflow-y: scroll; display: none;">
+    <div id = "settings" class = "window" style = "width: 560px; height: 300px; background-color: rgba(255, 255, 255, 1); overflow-y: scroll;">
       <p class = "closeButton" id = "settingsClose">❌</p>
       <p class = "draggableWindow" id = "settingsheader">✋</p>
 
-      <p style = "right: 50%; position: absolute; transform: translate(50%, 0); top: 5px; padding: 0px; margin: 0px; font-size: 40px; font-family: Oldenburg;">Settings</p>
+      <p style = "right: 50%; position: absolute; transform: translate(50%, 0); top: 5px; padding: 0px; margin: 0px; font-size: 40px; font-family: Oldenburg;" id = "settingsAH" class = "ahText">Settings</p>
 
       <div style = "padding-top: 50px;"> </div>
 
@@ -255,26 +256,31 @@
       </div>
 
     <div class = "settingsGrid">
-      <p style = "font-family: Oldenburg;" class = "sgTop1">Font Style</p>
-      <p style = "font-family: Oldenburg;" class = "sgTop2">Apply To</p>
+      <p style = "font-family: Oldenburg;" id = "applyTo">Apply To</p>
+      <p style = "font-family: Oldenburg;" id = "fontStyle">Font Style</p>
     
 
+    <!--Font Style Options for Top Bar-->  
+      <p id = "tbLabel">Top Bar</p>
 
-      <select id = "fontStyle" class = "sgLeft">
-        <option>Oldenburg</option>
-        <option>Winky Rough</option>
+      <select id = "topBarFS" name = "topBarFS">
+        <option value = "Winky Rough" selected>Original [Winky Rough]</option>
+        <option value = "Oldenburg">Oldenburg</option>
+        <option value = "Playpen Sans">Playpen Sans</option>
       </select>
 
-      <div class = "sgRight">
-        <input type = "checkbox" id = "topBarYes">
-        <label for="topBarYes">Top Bar</label>
-      </div>
+      <p id = "ahLabel">App Headings</p>
 
-      <div class = "sgRight2">
-        <input type = "checkbox" id = "bottomBarYes">
-        <label for="botttomBarYes">Bottom Bar</label>
-      </div>
+      <select id = "appHeadingsFS" name = "appHeadingsFS">
+        <option selected value = "Original">Original</option>
+        <option value = "Oldenburg">Oldenburg</option>
+        <option value = "Marker Felt, fantasy">Marker Felt</option>
+        <option value = "Comic Sans, cursive">Comic Sans, cursive</option>
+        <option value = "Playpen Sans">Playpen Sans</option>
+        <option value = "Winky Rough">Winky Rough</option>
+      </select>
 
+      <button id = "confirmFS">Confirm</button>
     </div>   
 
     
@@ -339,7 +345,7 @@
 
     <div id = "terminalHeader" style = "height: 36px;">
       <p class = "draggableWindow" id = "terminalheader">✋</p>
-      <p style = "justify-self: center; margin: 10px; font-family: Winky Rough, serif;">Terminal</p>
+      <p style = "justify-self: center; margin: 10px; font-family: Winky Rough, serif;" id = "termAH" class = "ahText">Terminal</p>
       <p class = "closeButton" id = "terminalClose">❌</p>
     </div>
 
