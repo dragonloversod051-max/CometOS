@@ -597,6 +597,7 @@ const confirmFS = document.getElementById("confirmFS")
 const topBarFS = document.getElementById("topBarFS")
 const appHeadingsFS = document.getElementById("appHeadingsFS")
 const nbFS = document.getElementById("nbFS")
+const famTreeFS = document.getElementById("famTreeFS")
 
 function masterFont (region, classy) {
   
@@ -640,7 +641,7 @@ function masterFont (region, classy) {
 masterFont(topBarFS, ".tbText")
 masterFont(appHeadingsFS, ".ahText")
 masterFont(nbFS, ".nbText")
-
+masterFont(famTreeFS, ".ftText")
 //oh my gehuine god. We now need to make a function for all this.
 
 
