@@ -141,7 +141,7 @@
 
     <div id = "profileWindow" style = "background-color: rgb(249, 244, 231); width: 200px; height: fit-content; position: absolute; left: 650px; top:-3px; border-radius: 20px; border: solid; display: none;">
       <h4 id = "profileName" style = "text-align: center; padding-bottom: 0px;"> </h4>
-      <p id = "profileDescription" style = "font-size: small; font-family: Comic Sans, cursive; text-align: center; padding-left: 5px; padding-right: 5px;"> </p>
+      <p id = "profileDescription" style = "font-size: small; text-align: center; padding-left: 5px; padding-right: 5px;" class = "ftText"> </p>
       <button style = "background-color: transparent; border: none; padding-left: 88px; color: rgb(164, 164, 164);" id = "profileClose"> <dfn>Back</dfn>  </button>
     </div>
     </div>
@@ -177,7 +177,7 @@
             </p>
       </div>
 
-      <div id ="noteContent" style = "padding-left:70px; text-align:left;">
+      <div id ="noteContent" style = "padding-left:70px; text-align:left;" class = "nbText">
 
       </div>  
       </div>
@@ -279,6 +279,16 @@
         <option value = "Playpen Sans">Playpen Sans</option>
         <option value = "Winky Rough">Winky Rough</option>
       </select>
+
+      <p id = "nbLabel">Notebook</p>
+
+      <select id = "nbFS" name = "nbFS">
+        <option selected value = "Playpen Sans">Original [Playpen Sans]</option>
+        <option value = "Winky Rough">Winky Rough</option>
+        <option value = "Oldenburg">Oldenburg</option>
+        <option value = "Comic Sans, cursive">Comic Sans, cursive</option>
+      </select>
+
 
       <button id = "confirmFS">Confirm</button>
     </div>   
