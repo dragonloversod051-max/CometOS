@@ -318,7 +318,7 @@ button{
 
 .settingsGrid{
     display: grid;
-    grid-template-columns: 100px 200px;
+    grid-template-columns: 200px 200px;
     grid-column-gap: 100px;
     grid-row-gap: 10px;
     grid-template-areas:
@@ -373,7 +373,18 @@ button{
     margin: 0px;
 }
 
+#famTreeFS{
+    grid-area: style4;
+}
 
+#ftLabel{
+    grid-area: apply4;
+    margin: 0px;
+}
+
+#ftText{
+    font-family: Comic Sans, cursive;
+}
 
 .tbText{
     font-family: Winky Rough, serif;
