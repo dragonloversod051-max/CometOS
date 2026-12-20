@@ -64,20 +64,24 @@ background-color: rgba(217, 255, 170, 0.8);
 }
 
 .sbTitle{
-    font-family: Playpen Sans;
     padding-top: 30px; 
     margin-left: 2px; 
     padding-bottom: 0px; 
     margin-bottom: 0px; 
-    line-height:0.8;
+    line-height:1.5em;
     margin-top: 1px;
+    overflow-wrap: break-word;
+    white-space: normal;
+    max-width: 100%;
 }
 
 .sbDate{
-    font-family: Playpen Sans; 
     margin-left: 2px; 
-    line-height: 0.5;
+    line-height: 1.5em;
     margin-bottom: 0px;
+    overflow-wrap: break-word;
+    white-space: normal;
+    max-width: 100%;
 }
 
 /* #endregion */
@@ -314,13 +318,15 @@ button{
 
 .settingsGrid{
     display: grid;
-    grid-template-columns: 100px 150px;
+    grid-template-columns: 100px 200px;
     grid-column-gap: 100px;
     grid-row-gap: 10px;
     grid-template-areas:
         "desc1 desc2"
         "apply style"
         "apply2 style2"
+        "apply3 style3"
+        "apply4 style4"
         "confirm confirm"
 
 }
@@ -358,7 +364,14 @@ button{
     grid-area: confirm;
 }
 
+#nbFS{
+    grid-area: style3;
+}
 
+#nbLabel{
+    grid-area: apply3;
+    margin: 0px;
+}
 
 
 
@@ -366,4 +379,9 @@ button{
     font-family: Winky Rough, serif;
     margin: 15px;
     position: absolute;
+}
+
+.nbText{
+    font-family: Playpen Sans;
+    text-align: left;
 }
