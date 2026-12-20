@@ -246,15 +246,15 @@ console.log("7");
 //Objects and storing for notebook window?
 var content = [
   {
-    title: `<p class = "sbTitle" style = "margin-top: 16px;">Welcome</p>`,
-    date: `<p class = "sbDate">5/7/2026</p>`,
+    title: `<p class = "sbTitle nbText" style = "margin-top: 16px;">Welcome</p>`,
+    date: `<p class = "sbDate nbText">5/7/2026</p>`,
     content: `
 
     <div id = "NotesContent">
 
         <!--Notes-->
-        <div style = "text-align: center">
-          <p contenteditable = "false" style = "text-align: center; font-family: Playpen Sans; padding-left: 70px; padding-right: 20px; padding-top: 0px; margin-top: 0px;">
+        <div style = "text-align: left">
+          <p contenteditable = "false" style = "padding-left: 20px; padding-right: 20px; padding-top: 0px; margin-top: 0px;" class = "nbText">
             Welcome to <strong>Fantasy Notes</strong>!
             <br>
             <br> So it's a New Academy! Pretty massive, actually. And they gave us each this diary.
@@ -268,6 +268,7 @@ var content = [
 
             <br><br> We've got loads of classes here. And we can choose most of them. This is mine:
             
+            <div style = "text-align: left;">
             <ul>
               <li> Swordfighting (I mean, obviously)</li>
               <li> Exploration </li>
@@ -277,6 +278,7 @@ var content = [
               not what you think.</dfn>
               <li> Spellbound (this is the spells and magic class) </li>
             </ul>          
+            </div>
             <br><br> Well, I gotta go to class now. I'll write more later. Goodbye!
           </p>
         </div>
@@ -285,10 +287,10 @@ var content = [
      
   },
    {
-    title: `<p class = "sbTitle">New Note</p>`,
-    date: `<p class = "sbDate">12/7/2026</p>`,
+    title: `<p class = "sbTitle nbText">New Note</p>`,
+    date: `<p class = "sbDate nbText">12/7/2026</p>`,
     content: `
-      <div style = "font-family: Playpen Sans; padding-left: 0px; padding-right: 20px; padding-top: 0px; padding-bottom: 0px;" contenteditable = "true" id = "editableNote" class = "nbNote">
+      <div style = "padding-left: 0px; padding-right: 20px; padding-top: 0px; padding-bottom: 0px;" contenteditable = "true" id = "editableNote" class = "nbNote nbText">
         <p>
           Here's some sample text
         </p>
@@ -594,18 +596,20 @@ else {
 const confirmFS = document.getElementById("confirmFS")
 const topBarFS = document.getElementById("topBarFS")
 const appHeadingsFS = document.getElementById("appHeadingsFS")
+const nbFS = document.getElementById("nbFS")
 
 function masterFont (region, classy) {
   
   confirmFS.addEventListener("click", () => {
 
-    if (appHeadingsFS.value != "Original") {      
+    if (region != appHeadingsFS) {      
       document.querySelectorAll(classy).forEach((text) => {
       text.style.fontFamily = region.value})
       console.log("1")
     }
 
     else {
+      if (region.value === "Original") {
         const famTreeAH = document.getElementById("famTreeAH")
         famTreeAH.style.fontFamily = "Marker Felt, fantasy"
 
@@ -620,6 +624,13 @@ function masterFont (region, classy) {
 
         console.log("BRUH")
     }
+      else {
+      document.querySelectorAll(classy).forEach((text) => {
+      text.style.fontFamily = region.value})
+      console.log("2")
+      }
+  
+  }
                 
     }     
 
@@ -628,6 +639,7 @@ function masterFont (region, classy) {
 
 masterFont(topBarFS, ".tbText")
 masterFont(appHeadingsFS, ".ahText")
+masterFont(nbFS, ".nbText")
 
 //oh my gehuine god. We now need to make a function for all this.
 
