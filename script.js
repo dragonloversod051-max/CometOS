@@ -797,6 +797,7 @@ function newP(message) {
   answer.style.marginLeft = "20px"
   answer.textContent = message;
   textWrapper.appendChild(answer);
+  textW.scrollTop = textW.scrollHeight
 }
 
 function selectInTerminal() {
@@ -812,7 +813,7 @@ document.addEventListener("keydown", function(event) {
   if (event.key === "Enter") {
 
 
-    if (termI.value.trim() === "help") {
+    if (termI.value.trim().toLowerCase() === "help") {
       newP("List of Commands:")
       newP("about - About the OS(told from Comet's perspective)");
       newP("why - Why was the actual OS built");
@@ -822,7 +823,7 @@ document.addEventListener("keydown", function(event) {
       newP("close syn - Shows all <close> commands");
     }
 
-    else if (termI.value.trim() === "about") {
+    else if (termI.value.trim().toLowerCase() === "about") {
       newP(`This is my WebOS! (I am, obviously, Comet) When I started at the Arx
         Nubium, they said we needed a place to keep all our thoughts, and observations
         and other stuff. And they were pretty lenient with what
@@ -838,7 +839,7 @@ document.addEventListener("keydown", function(event) {
 
 
 
-    else if (termI.value.trim() === "why") {
+    else if (termI.value.trim().toLowerCase() === "why") {
       newP(`CometOS was built as a project for the Stardance challenge (2026) by
         Hack Club, as I (the developer) was starting out with html, js and css
         using WebOS guide. Since then it has been shipped to Hack Club Phantom
@@ -846,17 +847,17 @@ document.addEventListener("keydown", function(event) {
         be updated.`)
     }
 
-    else if (termI.value.includes("cast spell")) {
+    else if (termI.value.toLowerCase().includes("cast spell")) {
       newP("Error 52: Magical essence is offline. arcnOS version 11.0+ required to access from device.")
     }
 
-    else if(termI.value.trim() === "clear") {
+    else if(termI.value.trim().toLowerCase() === "clear") {
       selectInTerminal()
       newP("This is the terminal. Type 'help' for a list of commands.")
     }
 
     // #region 'open' commands
-    else if(termI.value.trim() === "open syn") {
+    else if(termI.value.trim().toLowerCase() === "open syn") {
       newP("All open commands:")
       newP("open intro")
       newP("open notebook")
@@ -865,29 +866,29 @@ document.addEventListener("keydown", function(event) {
       newP("open settings")
     }
 
-    else if(termI.value.trim() === "open intro") {
+    else if(termI.value.trim().toLowerCase() === "open intro") {
       openWindow(welcomeScreen)
     }
 
-    else if(termI.value.trim() === "open notebook") {
+    else if(termI.value.trim().toLowerCase() === "open notebook") {
       openWindow(notebook)
     }
 
-    else if(termI.value.trim() === "open tree") {
+    else if(termI.value.trim().toLowerCase() === "open tree") {
       openWindow(familyTree)
     }
 
-    else if(termI.value.trim() === "open calculator") {
+    else if(termI.value.trim().toLowerCase() === "open calculator") {
       openWindow(calculator)
     }
 
-    else if(termI.value.trim() === "open settings") {
+    else if(termI.value.trim().toLowerCase() === "open settings") {
       openWindow(settings)
     }
     // #endregion
   
     // #region 'close' commands
-    else if(termI.value.trim() === "close syn") {
+    else if(termI.value.trim().toLowerCase() === "close syn") {
       newP("All close commands:")
       newP("close intro")
       newP("close notebook")
@@ -897,27 +898,27 @@ document.addEventListener("keydown", function(event) {
       newP("close terminal")
     }
 
-    else if(termI.value.trim() === "close intro") {
+    else if(termI.value.trim().toLowerCase() === "close intro") {
       closeWindow(welcomeScreen)
     }
 
-    else if(termI.value.trim() === "close notebook") {
+    else if(termI.value.trim().toLowerCase() === "close notebook") {
       closeWindow(notebook)
     }
 
-    else if(termI.value.trim() === "close tree") {
+    else if(termI.value.trim().toLowerCase() === "close tree") {
       closeWindow(familyTree)
     }
 
-    else if(termI.value.trim() === "close calculator") {
+    else if(termI.value.trim().toLowerCase() === "close calculator") {
       closeWindow(calculator)
     }
 
-    else if(termI.value.trim() === "close settings") {
+    else if(termI.value.trim().toLowerCase() === "close settings") {
       closeWindow(settings)
     }
 
-    else if(termI.value.trim() === "close terminal") {
+    else if(termI.value.trim().toLowerCase() === "close terminal") {
       closeWindow(terminal)
     }
 
