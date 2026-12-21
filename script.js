@@ -246,8 +246,8 @@ console.log("7");
 //Objects and storing for notebook window?
 var content = [
   {
-    title: `<p class = "sbTitle nbText" style = "margin-top: 16px;">Welcome</p>`,
-    date: `<p class = "sbDate nbText">5/7/2026</p>`,
+    title: `<p class = "sbTitle nbText sba" style = "margin-top: 16px;">Welcome</p>`,
+    date: `<p class = "sbDate nbText sba">5/7/2026</p>`,
     content: `
 
     <div id = "NotesContent">
@@ -287,11 +287,11 @@ var content = [
      
   },
    {
-    title: `<p class = "sbTitle nbText">New Note</p>`,
-    date: `<p class = "sbDate nbText">12/7/2026</p>`,
+    title: `<p class = "sbTitle nbText sba">New Note</p>`,
+    date: `<p class = "sbDate nbText sba">12/7/2026</p>`,
     content: `
       <div style = "padding-left: 0px; padding-right: 20px; padding-top: 0px; padding-bottom: 0px;" contenteditable = "true" id = "editableNote" class = "nbNote nbText">
-        <p>
+        <p class = "nbText">
           Here's some sample text
         </p>
       </div>
@@ -305,6 +305,7 @@ if (savedNotes) {
     content = JSON.parse(savedNotes);
 }
 
+const savedPrefs = JSON.parse(localStorage.getItem("fontSettings")) || {}
 
 
 var noteContent = document.getElementById("#noteContent")
@@ -313,7 +314,6 @@ function setNotesContent(index) {
 
 var noteContent = document.querySelector("#noteContent")
 noteContent.innerHTML = content[index].content
-
 if (index === 1) {
     var editableNote = document.getElementById("editableNote");
 
@@ -323,11 +323,10 @@ if (index === 1) {
         console.log(document.getElementById("noteContent").innerHTML);
     });
 }
-
-
+const nbFS = document.getElementById("nbFS")
+masterFont2(nbFS, ".nbText")
 }
 setNotesContent(0);
-
 console.log("8");
 
 
@@ -598,11 +597,18 @@ const topBarFS = document.getElementById("topBarFS")
 const appHeadingsFS = document.getElementById("appHeadingsFS")
 const nbFS = document.getElementById("nbFS")
 const famTreeFS = document.getElementById("famTreeFS")
+const settingsFS = document.getElementById("settingsFS")
 
 function masterFont (region, classy) {
-  
-  confirmFS.addEventListener("click", () => {
 
+  if (savedPrefs[classy]) {
+    region.value = savedPrefs[classy]
+    applyFont();
+  }
+  
+  confirmFS.addEventListener("click", applyFont)
+
+  function applyFont () {
     if (region != appHeadingsFS) {      
       document.querySelectorAll(classy).forEach((text) => {
       text.style.fontFamily = region.value})
@@ -629,19 +635,59 @@ function masterFont (region, classy) {
       document.querySelectorAll(classy).forEach((text) => {
       text.style.fontFamily = region.value})
       console.log("2")
-      }
+      }    
+
   
+    }
+
+    // Alright, so, savedPrefs is the object we are using
+    // Classy is the class selector (".tbText")
+    // region.value is the actual font style (Oldenburg)
+    savedPrefs[classy] = region.value
+    localStorage.setItem("fontSettings", JSON.stringify(savedPrefs))
   }
                 
-    }     
+}     
 
-  )}
+  
 
 
 masterFont(topBarFS, ".tbText")
 masterFont(appHeadingsFS, ".ahText")
 masterFont(nbFS, ".nbText")
 masterFont(famTreeFS, ".ftText")
+masterFont(settingsFS, ".settingsText")
+
+
+function masterFont2 (region, classy) {
+
+  if (savedPrefs[classy]) {
+    region.value = savedPrefs[classy]
+    applyFont();
+  }
+
+  const text = document.querySelectorAll(".sba")
+  
+  text.forEach((text) => {
+    text.addEventListener("click", applyFont)
+  })
+
+  function applyFont () {
+
+      document.querySelectorAll(classy).forEach((text) => {
+      text.style.fontFamily = region.value})
+      console.log("2")
+
+    // Alright, so, savedPrefs is the object we are using
+    // Classy is the class selector (".tbText")
+    // region.value is the actual font style (Oldenburg)
+    savedPrefs[classy] = region.value
+    localStorage.setItem("fontSettings", JSON.stringify(savedPrefs))
+  }
+                
+} 
+
+
 //oh my gehuine god. We now need to make a function for all this.
 
 
@@ -895,9 +941,3 @@ document.addEventListener("keydown", function(event) {
 })
 // #endregion
 
-
-var fontStyle = document.getElementById("fontStyle")
-
-if (fontStyle.value === "Oldenburg") {
-  console.log("HI")
-}
