@@ -9,7 +9,7 @@
     </head>
 
   <link rel="stylesheet"
-    href="https://fonts.googleapis.com/css?family=Playpen+Sans|Oldenburg|Winky+Rough|Electrolize">
+    href="https://fonts.googleapis.com/css?family=Playpen+Sans|Oldenburg|Winky+Rough|Electrolize|Nunito">
    
     
 
@@ -243,7 +243,7 @@
 
       <div style = "padding-top: 50px;"> </div>
 
-      <p style = "font-family: Oldenburg;">Wallpaper:</p>
+      <p class = "settingsText">Wallpaper:</p>
 
       <div style = "display: flexbox;">
         <button id = "WP1" class = "buttonWP"> <img src = 'Landscape.png' class = "settingsWP"> </button>
@@ -256,49 +256,67 @@
       </div>
 
     <div class = "settingsGrid">
-      <p style = "font-family: Oldenburg;" id = "applyTo">Apply To</p>
-      <p style = "font-family: Oldenburg;" id = "fontStyle">Font Style</p>
+      <p class = "settingsText" id = "applyTo">Region</p>
+      <p class = "settingsText" id = "fontStyle">Font Style</p>
     
 
     <!--Font Style Options for Top Bar-->  
-      <p id = "tbLabel">Top Bar</p>
+      <p id = "tbLabel" class = "settingsText">Top Bar</p>
 
-      <select id = "topBarFS" name = "topBarFS">
+      <select id = "topBarFS" name = "topBarFS" class = "settingsText">
         <option value = "Winky Rough" selected>Original [Winky Rough]</option>
         <option value = "Oldenburg">Oldenburg</option>
         <option value = "Playpen Sans">Playpen Sans</option>
+        <option value = "Nunito">Nunito</option>
       </select>
 
-      <p id = "ahLabel">App Headings</p>
+      <p id = "ahLabel" class = "settingsText">App Headings</p>
 
-      <select id = "appHeadingsFS" name = "appHeadingsFS">
+      <select id = "appHeadingsFS" name = "appHeadingsFS" class = "settingsText">
         <option selected value = "Original">Original</option>
         <option value = "Oldenburg">Oldenburg</option>
         <option value = "Marker Felt, fantasy">Marker Felt</option>
         <option value = "Comic Sans, cursive">Comic Sans, cursive</option>
         <option value = "Playpen Sans">Playpen Sans</option>
         <option value = "Winky Rough">Winky Rough</option>
+        <option value = "Nunito">Nunito</option>
       </select>
 
-      <p id = "nbLabel">Notebook</p>
+      <p id = "nbLabel" class = "settingsText">Notebook</p>
 
-      <select id = "nbFS" name = "nbFS">
+      <select id = "nbFS" name = "nbFS" class = "settingsText">
         <option selected value = "Playpen Sans">Original [Playpen Sans]</option>
         <option value = "Winky Rough">Winky Rough</option>
         <option value = "Oldenburg">Oldenburg</option>
         <option value = "Comic Sans, cursive">Comic Sans, cursive</option>
+        <option value = "Nunito">Nunito</option>
+
       </select>
 
-      <p id = "ftLabel">Family Tree [profile window]</p>
+      <p id = "ftLabel" class = "settingsText">Family Tree [profile window]</p>
 
-      <select id = "famTreeFS" name = "famTreeFS">
+      <select id = "famTreeFS" name = "famTreeFS" class = "settingsText">
         <option selected value = "Comic Sans, cursive">Original [Comic Sans, cursive]</option>
         <option value = "Playpen Sans">Playpen Sans</option>
         <option value = "Winky Rough">Winky Rough</option>
         <option value = "Oldenburg">Oldenburg</option>
+        <option value = "Nunito">Nunito</option>
      </select>
 
-      <button id = "confirmFS">Confirm</button>
+
+     <p id = "settingsLabel" class = "settingsText">Settings</p>
+
+     <select id = "settingsFS" name = "settingsFS" class = "settingsText">
+      <option selected value = "Oldenburg">Original [Oldenburg]</option>
+      <option value = "Winky Rough">Winky Rough</option>
+      <option value = "Playpen Sans">Playpen Sans</option>
+      <option value = "Comic Sans, cursive">Comic Sans, cursive</option>
+      <option value = "Marker Felt">Marker Felt</option>
+      <option value = "Nunito">Nunito</option>
+     </select>
+
+
+      <button id = "confirmFS" class = "settingsText">Confirm</button>
     </div>   
 
     
