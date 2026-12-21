@@ -318,8 +318,8 @@ button{
 
 .settingsGrid{
     display: grid;
-    grid-template-columns: 200px 200px;
-    grid-column-gap: 100px;
+    grid-template-columns: 250px 250px;
+    grid-column-gap: 50px;
     grid-row-gap: 10px;
     grid-template-areas:
         "desc1 desc2"
@@ -327,6 +327,7 @@ button{
         "apply2 style2"
         "apply3 style3"
         "apply4 style4"
+        "apply5 style5"
         "confirm confirm"
 
 }
@@ -386,6 +387,15 @@ button{
     font-family: Comic Sans, cursive;
 }
 
+#settingsLabel{
+    grid-area: apply5;
+    margin: 0px;
+}
+
+#settingsFS{
+    grid-area: style5;
+}
+
 .tbText{
     font-family: Winky Rough, serif;
     margin: 15px;
@@ -395,4 +405,8 @@ button{
 .nbText{
     font-family: Playpen Sans;
     text-align: left;
+}
+
+.settingsText{
+    font-family: Oldenburg;
 }
