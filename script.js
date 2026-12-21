@@ -320,7 +320,6 @@ if (index === 1) {
     editableNote.addEventListener("input", function () {
         content[1].content = noteContent.innerHTML;
         localStorage.setItem("notes", JSON.stringify(content));
-        console.log(document.getElementById("noteContent").innerHTML);
     });
 }
 const nbFS = document.getElementById("nbFS")
@@ -629,12 +628,10 @@ function masterFont (region, classy) {
         const termAH = document.getElementById("termAH")
         termAH.style.fontFamily = "Winky Rough, serif"
 
-        console.log("BRUH")
     }
       else {
       document.querySelectorAll(classy).forEach((text) => {
       text.style.fontFamily = region.value})
-      console.log("2")
       }    
 
   
@@ -676,7 +673,6 @@ function masterFont2 (region, classy) {
 
       document.querySelectorAll(classy).forEach((text) => {
       text.style.fontFamily = region.value})
-      console.log("2")
 
     // Alright, so, savedPrefs is the object we are using
     // Classy is the class selector (".tbText")
