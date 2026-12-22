@@ -20,8 +20,9 @@ Click on the link to open it and run CometOS in your browser!
 - The current date and time in the top bar
 - A battery detector with custom text
 - All apps and windows are draggable, for easy use and accessibility. The windows all have adaptive drag bounds
-- A settings app where you can change the wallpaper
+- A settings app where you can change the wallpaper and font style
 - A calculator app that can work with decimals as well (the decimal point will not show until you input the next number)
+- A terminal app with inbuilt commands (and an easter egg)
 
 
 
