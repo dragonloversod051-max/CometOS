@@ -31,7 +31,7 @@ Wallpapers were free Pixabay Resources which WERE NOT Ai generated.
 
 The wallpaper labelled "Landscape.png" was then edited in Canva to appear the way it is now.
 
-The icon for the terminal app(![alt text](image.png)) is by user Royyan Wijaya(https://www.flaticon.com/authors/royyan-wijaya) on flaticon.
+The icon for the terminal app(<img src="image.png" alt="Terminal app icon" width="32" height="auto">) is by user Royyan Wijaya(https://www.flaticon.com/authors/royyan-wijaya) on flaticon.
 
 Guides Used:
 https://jams.hackclub.com/batch/webOS
