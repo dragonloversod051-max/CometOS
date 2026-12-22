@@ -637,6 +637,9 @@ function masterFont (region, classy) {
         const termAH = document.getElementById("termAH")
         termAH.style.fontFamily = "Winky Rough, serif"
 
+        const famTreeAH2 = document.getElementById("famTreeAH2")
+        famTreeAH2.style.fontFamily = "Comic Sans, cursive"
+
     }
       else {
       document.querySelectorAll(classy).forEach((text) => {
