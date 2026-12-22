@@ -303,6 +303,20 @@ var savedNotes = localStorage.getItem("notes");
 
 if (savedNotes) {
     content = JSON.parse(savedNotes);
+
+    content.forEach((note) => {
+      var temp = document.createElement("div")
+      temp.innerHTML = note.title
+      temp.querySelector("p").classList.add("nbText", "sba")
+      note.title = temp.innerHTML
+
+      var temp2 = document.createElement("div")
+      temp2.innerHTML = note.date
+      temp2.querySelector("p").classList.add("nbText", "sba")
+      note.date = temp2.innerHTML
+        })
+
+    localStorage.setItem("notes", JSON.stringify(content))
 }
 
 const savedPrefs = JSON.parse(localStorage.getItem("fontSettings")) || {}
