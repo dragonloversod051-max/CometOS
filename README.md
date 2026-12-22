@@ -2,7 +2,7 @@
 
 This is a WebOS designed for a fictional character- Comet of the continent of Alarica, a student at an academy known as the Arx Nubium.
 
-<img width="1440" height="813" alt="Screenshot 2026-10-31 at 4 19 16 PM" src="https://github.com/user-attachments/assets/a7cb298f-41aa-4636-bdcd-178135365067" />
+![Uploading Screenshot 2026-12-22 at 12.03.22 PM.png…]()
 
 
 
