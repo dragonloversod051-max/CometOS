@@ -34,8 +34,8 @@ The wallpaper labelled "Landscape.png" was then edited in Canva to appear the wa
 The icon for the terminal app(<img src="image.png" alt="Terminal app icon" width="32" height="auto">) is by user Royyan Wijaya(https://www.flaticon.com/authors/royyan-wijaya) on flaticon.
 
 Guides Used:
-https://jams.hackclub.com/batch/webOS
-https://www.youtube.com/watch?v=dQeyBN9BBwg
+https://jams.hackclub.com/batch/webOS <br>
+https://www.youtube.com/watch?v=dQeyBN9BBwg <br>
 https://www.youtube.com/watch?v=I5kj-YsmWjM&t=123s
 
 AI usage declaration: I used Chatgpt, Gemini (occasionally) and the inbuilt AI help in VS Code (occasionally) to help in understanding sections of code and debugging where I simply couldn't. However, it DID NOT WRITE my code, it simply helped me understand *some* methods, functions, and parts of it. The code itself is written by me.
