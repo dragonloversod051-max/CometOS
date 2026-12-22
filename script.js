@@ -824,8 +824,11 @@ function clearTerminal(p) {
 document.addEventListener("keydown", function(event) {
   if (event.key === "Enter") {
 
+    if (termI.value.trim() === "") {
+      //absolutely nthn
+    }
 
-    if (termI.value.trim().toLowerCase() === "help") {
+    else if (termI.value.trim().toLowerCase() === "help") {
       newP("List of Commands:")
       newP("about - About the OS(told from Comet's perspective)");
       newP("why - Why was the actual OS built");
