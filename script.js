@@ -894,47 +894,4 @@ document.addEventListener("keydown", function(event) {
       newP("close notebook")
       newP("close tree")
       newP("close calculator")
-      newP("close settings")
-      newP("close terminal")
-    }
-
-    else if(termI.value.trim().toLowerCase() === "close intro") {
-      closeWindow(welcomeScreen)
-    }
-
-    else if(termI.value.trim().toLowerCase() === "close notebook") {
-      closeWindow(notebook)
-    }
-
-    else if(termI.value.trim().toLowerCase() === "close tree") {
-      closeWindow(familyTree)
-    }
-
-    else if(termI.value.trim().toLowerCase() === "close calculator") {
-      closeWindow(calculator)
-    }
-
-    else if(termI.value.trim().toLowerCase() === "close settings") {
-      closeWindow(settings)
-    }
-
-    else if(termI.value.trim().toLowerCase() === "close terminal") {
-      closeWindow(terminal)
-    }
-
-    // #endregion
-
-    //if they just type a non existent command
-    else {
-      newP(`Command not recognized. Please try again`)
-    }
-
-    //clears the input bar
-    if (termI.value.trim() !== "") {
-      termI.value = ""
-      }
-
-  }
-})
-// #endregion
-
+      newP("close settin
