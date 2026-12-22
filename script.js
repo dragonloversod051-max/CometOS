@@ -897,6 +897,10 @@ document.addEventListener("keydown", function(event) {
     else if(termI.value.trim().toLowerCase() === "open settings") {
       openWindow(settings)
     }
+
+    else if (termI.value.trim().toLowerCase() === "open terminal") {
+      openWindow(terminal)
+    }
     // #endregion
   
     // #region 'close' commands
