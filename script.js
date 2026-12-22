@@ -337,13 +337,8 @@ function addToSidebar(index){
   var newDiv = document.createElement("div")
 
   newDiv.innerHTML = `
-    <p style="margin: 0px;">
-      ${note.title}
-    </p>
-    <p style="font-size: 12px; margin: 0px;">
-      ${note.date}
-    </p>
-    `;
+  ${note.title}
+  ${note.date}`;
 
 
   newDiv.addEventListener("click", function() {
